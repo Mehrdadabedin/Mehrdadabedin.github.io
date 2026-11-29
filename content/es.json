@@ -56,7 +56,9 @@
         "v": "React, TypeScript, Python, C# / .NET, Azure, Dynamics 365"
       }
     ],
-    "scroll": "Desplázate"
+    "scroll": "Desplázate",
+    "photoAlt": "Retrato en pixel art de Mehrdad Abedin",
+    "techTitle": "Herramientas que uso"
   },
   "experience": {
     "title": "19 años, tres países.",

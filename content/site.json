@@ -148,6 +148,52 @@
       ]
     }
   ],
+  "tech": [
+    {
+      "id": "python",
+      "name": "Python"
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript"
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript"
+    },
+    {
+      "id": "react",
+      "name": "React"
+    },
+    {
+      "id": "fastapi",
+      "name": "FastAPI"
+    },
+    {
+      "id": "django",
+      "name": "Django"
+    },
+    {
+      "id": "dotnet",
+      "name": ".NET"
+    },
+    {
+      "id": "laravel",
+      "name": "Laravel"
+    },
+    {
+      "id": "postgresql",
+      "name": "PostgreSQL"
+    },
+    {
+      "id": "docker",
+      "name": "Docker"
+    },
+    {
+      "id": "claude",
+      "name": "Claude Code"
+    }
+  ],
   "capabilities": [
     "ai",
     "azure",

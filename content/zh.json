@@ -56,7 +56,9 @@
         "v": "React、TypeScript、Python、C# / .NET、Azure、Dynamics 365"
       }
     ],
-    "scroll": "向下滚动"
+    "scroll": "向下滚动",
+    "photoAlt": "Mehrdad Abedin 的像素风肖像",
+    "techTitle": "常用工具"
   },
   "experience": {
     "title": "19 年，三个国家。",

@@ -330,6 +330,8 @@ function validateSite(site, dicts) {
   else for (const g of site.toolbox) {
     for (const [code, d] of Object.entries(dicts)) if (!d.experience?.toolGroups?.[g.group]) errs.push(`content/${code}.json: experience.toolGroups.${g.group} is missing`);
   }
+  if (!Array.isArray(site.tech)) errs.push('tech must be an array');
+  else site.tech.forEach((x, i) => { if (!x || !/^[a-z0-9]+$/.test(x.id || '') || !x.name) errs.push(`tech[${i}] needs an "id" (the l-<id> symbol in src/partials/sprite.html) and a "name"`); });
   if (!Array.isArray(site.certificates)) errs.push('certificates must be an array ([] when empty)');
   else site.certificates.forEach((cert, i) => {
     const where = `certificates[${i}]`;
