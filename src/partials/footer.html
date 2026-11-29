@@ -17,7 +17,8 @@
         <p class="footer-head" id="footer-elsewhere">{{t.footer.elsewhere}}</p>
         <ul role="list" aria-labelledby="footer-elsewhere">
           <li><a href="{{site.links.github}}" rel="noopener me">GitHub</a></li>
-          <li><a href="{{site.project.url}}" rel="noopener">{{site.project.host}}</a></li>
+          {{#if site.links.linkedin}}<li><a href="{{site.links.linkedin}}" rel="noopener me">LinkedIn</a></li>
+          {{/if}}          <li><a href="{{site.project.url}}" rel="noopener">{{site.project.host}}</a></li>
           <li><a href="{{contact.mailto}}">{{t.contact.emailLabel}}</a></li>
         </ul>
       </div>

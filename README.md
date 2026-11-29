@@ -100,6 +100,17 @@ While `certificates` is an empty array, the certifications section and its navig
 
 No other fields are accepted, so typos are caught by the build. (JSON does not allow comments — the commented example above is for illustration only; real entries are plain objects.)
 
+### Editing the CV data (experience, toolbox, LinkedIn)
+
+The Experience section is built from two places:
+
+- `content/site.json` holds the language-neutral facts: `experience` (one entry per role: `id`, `org`, `from` year, `to` year or `""` for the current role), `toolbox` (chip groups: `group` id and `items`), `person` (`locality`, `region`, `country`, `knowsLanguage` for the structured data) and `links.linkedin`.
+- `content/<lang>.json` holds the text under `experience`: for each `id` in `experience.items` a `role`, a `place` and a list of `points`; a label per toolbox group in `experience.toolGroups`; `education` and `languages` rows.
+
+The build fails when a role or a toolbox group in `site.json` has no text in one of the languages. The order of the roles on the page is the order in `site.json`. Remove `links.linkedin` to hide the LinkedIn button and footer link.
+
+The "Ways to work together" list is `approach.ways` in each language file.
+
 ## Social cards and icons
 
 `build.mjs` writes an SVG social card per language to `dist/og/<lang>.svg`. Most social networks need PNG, so pre-rendered PNGs are committed in `src/static/og/` together with `apple-touch-icon.png` and `icon-192/512.png`; the build uses them when present. After changing the name, roles or card design, regenerate them with a locally installed Chrome/Chromium (no npm packages needed):

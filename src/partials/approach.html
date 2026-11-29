@@ -13,5 +13,18 @@
       </li>
       {{/each}}
     </ol>
+
+    <div class="ways-head" data-reveal>
+      <h3 class="ways-title">{{t.approach.waysTitle | title}}</h3>
+      <p class="ways-intro">{{t.approach.waysIntro}}</p>
+    </div>
+    <ol class="catalog" role="list">
+      {{#each t.approach.ways}}<li class="cat-row" data-reveal>
+        <span class="cat-num" aria-hidden="true">{{@num}}</span>
+        <h4 class="cat-title">{{title}}</h4>
+        <p class="cat-body">{{body}}</p>
+      </li>
+      {{/each}}
+    </ol>
   </div>
 </section>

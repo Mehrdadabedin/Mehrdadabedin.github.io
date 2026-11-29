@@ -265,6 +265,7 @@ const SAME_IN_EVERY_LANGUAGE = new Set([
   'certificates.issuer',
   'contact.whatsapp',
   'contact.github',
+  'contact.linkedin',
   'showcase.figure.curve',
   'showcase.figure.hero',
 ]);
@@ -314,6 +315,21 @@ function validateSite(site, dicts) {
     if (!/^\d{8,15}$/.test(digits)) errs.push('contact.phone must be an international number: country code + number, 8–15 digits (e.g. "+34 600 000 000")');
   }
   if (!/^https:\/\//.test(site.links?.github || '')) errs.push('links.github must be an https URL');
+  if (site.links?.linkedin !== undefined && !/^https:\/\//.test(site.links.linkedin)) errs.push('links.linkedin must be an https URL (or omitted)');
+  const p = site.person || {};
+  if (!p.locality || !/^[A-Z]{2}$/.test(p.country || '') || !Array.isArray(p.knowsLanguage)) errs.push('person needs "locality", a two-letter "country" and a "knowsLanguage" array');
+  if (!Array.isArray(site.experience) || !site.experience.length) errs.push('experience must be a non-empty array');
+  else site.experience.forEach((e, i) => {
+    const where = `experience[${i}]`;
+    if (!e || !e.id || !e.org) { errs.push(`${where}: "id" and "org" are required`); return; }
+    if (!/^\d{4}$/.test(e.from || '')) errs.push(`${where}: "from" must be a year (YYYY)`);
+    if (e.to !== '' && !/^\d{4}$/.test(e.to || 'x')) errs.push(`${where}: "to" must be a year (YYYY), or "" for a current role`);
+    for (const [code, d] of Object.entries(dicts)) if (!d.experience?.items?.[e.id]) errs.push(`content/${code}.json: experience.items.${e.id} is missing`);
+  });
+  if (!Array.isArray(site.toolbox)) errs.push('toolbox must be an array');
+  else for (const g of site.toolbox) {
+    for (const [code, d] of Object.entries(dicts)) if (!d.experience?.toolGroups?.[g.group]) errs.push(`content/${code}.json: experience.toolGroups.${g.group} is missing`);
+  }
   if (!Array.isArray(site.certificates)) errs.push('certificates must be an array ([] when empty)');
   else site.certificates.forEach((cert, i) => {
     const where = `certificates[${i}]`;
@@ -607,7 +623,7 @@ async function build() {
   for (const l of langs) {
     const t = dicts[l.code];
     const canonical = `${base}${l.path}`;
-    const navIds = ['capabilities', 'work', ...(hasCerts ? ['certificates'] : []), 'security', 'approach', 'contact'];
+    const navIds = ['experience', 'work', 'capabilities', ...(hasCerts ? ['certificates'] : []), 'security', 'approach', 'contact'];
     const nav = navIds.map((id, i) => ({ id, label: t.nav[id], num: pad2(i + 1) }));
     const sec = Object.fromEntries(nav.map((n) => [n.id, n.num]));
     const mail = (subject) => `mailto:${site.contact.email}?subject=${encodeURIComponent(subject)}`;
@@ -621,6 +637,7 @@ async function build() {
       tel: hasPhone ? `tel:+${digits}` : '',
       phoneDisplay: hasPhone ? (site.contact.phoneDisplay || `+${digits}`) : '',
     };
+    const experience = site.experience.map((e) => ({ org: e.org, from: e.from, to: e.to || t.experience.present, ...t.experience.items[e.id] }));
     const certs = certsSorted.map((c) => ({ name: c.name, code: c.code || '', date: c.date || '', url: c.url || '', dateLabel: c.date ? formatCertDate(c.date, l.htmlLang) : '' }));
     const og = ogFor(l.code);
     const headline = t.hero.roles.join(' · ');
@@ -632,7 +649,9 @@ async function build() {
       description: t.meta.description,
       url: `${base}/`,
       email: `mailto:${site.contact.email}`,
-      sameAs: [site.links.github],
+      sameAs: [site.links.github, ...(site.links.linkedin ? [site.links.linkedin] : [])],
+      address: { '@type': 'PostalAddress', addressLocality: site.person.locality, ...(site.person.region ? { addressRegion: site.person.region } : {}), addressCountry: site.person.country },
+      knowsLanguage: site.person.knowsLanguage,
       knowsAbout: site.capabilities.map((id) => t.capabilities.items[id].title),
       ...(hasPhone ? { telephone: `+${digits}` } : {}),
       ...(hasCerts ? {
@@ -665,6 +684,8 @@ async function build() {
       sec,
       nameParts,
       capabilities: site.capabilities.map((id) => ({ id, ...t.capabilities.items[id] })),
+      experience,
+      toolbox: site.toolbox.map((g) => ({ label: t.experience.toolGroups[g.group], items: g.items })),
       stack: site.project.stack.map((g) => ({ label: t.showcase.stackGroups[g.group], items: g.items })),
       certs,
       hasCerts,
@@ -696,6 +717,7 @@ async function build() {
       `- ${m.email}${colon}${site.contact.email}`,
       ...(hasPhone ? [`- WhatsApp: https://wa.me/${digits}`, `- ${m.phone}${colon}${contact.phoneDisplay}`] : []),
       `- GitHub: ${site.links.github}`,
+      ...(site.links.linkedin ? [`- LinkedIn: ${site.links.linkedin}`] : []),
     ];
     const llms = [
       `# ${site.name}`,
@@ -709,9 +731,31 @@ async function build() {
       plain(t.hero.lead),
       plain(t.hero.intro),
       '',
+      ...t.hero.spec.map((s) => `- ${s.k}${colon}${s.v}`),
+      '',
+      `## ${m.experience}`,
+      '',
+      ...experience.flatMap((e) => [`- ${e.from} – ${e.to} · ${e.org} · ${e.role} · ${e.place}`, ...e.points.map((x) => `  - ${plain(x)}`)]),
+      '',
+      `## ${m.toolbox}`,
+      '',
+      ...site.toolbox.map((g) => `- ${t.experience.toolGroups[g.group]}${colon}${g.items.join(', ')}`),
+      '',
+      `## ${m.education}`,
+      '',
+      ...t.experience.education.map((x) => `- ${x.k}${colon}${x.v}`),
+      '',
+      `## ${m.spoken}`,
+      '',
+      ...t.experience.languages.map((x) => `- ${x.k}${colon}${x.v}`),
+      '',
       `## ${m.capabilities}`,
       '',
       ...site.capabilities.map((id) => `- ${t.capabilities.items[id].title}: ${plain(t.capabilities.items[id].body)}`),
+      '',
+      `## ${m.ways}`,
+      '',
+      ...t.approach.ways.map((w) => `- ${w.title}: ${plain(w.body)}`),
       '',
       `## ${m.project}`,
       '',

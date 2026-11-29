@@ -1,0 +1,52 @@
+<section class="section" id="experience" aria-labelledby="experience-title">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="sec-label"><span class="sec-num">{{sec.experience}}</span><span class="sec-name">{{t.nav.experience}}</span></p>
+      <h2 class="sec-title" id="experience-title">{{t.experience.title | title}}</h2>
+      <p class="sec-intro">{{t.experience.intro}}</p>
+    </header>
+
+    <ol class="xp" role="list">
+      {{#each experience}}<li class="xp-row" data-reveal>
+        <p class="xp-period">{{from}} – {{to}}</p>
+        <div class="xp-head">
+          <h3 class="xp-org" translate="no">{{org}}</h3>
+          <p class="xp-role">{{role}}</p>
+          <p class="xp-place">{{place}}</p>
+        </div>
+        <ul class="xp-points" role="list">
+          {{#each points}}<li>{{this}}</li>
+          {{/each}}
+        </ul>
+      </li>
+      {{/each}}
+    </ol>
+
+    <div class="xp-block" data-reveal>
+      <h3 class="case-subtitle">{{t.experience.toolboxTitle}}</h3>
+      <div class="stack-groups">
+        {{#each toolbox}}<div class="stack-group">
+          <p class="stack-label">{{label}}</p>
+          <ul class="chips" role="list">{{#each items}}<li class="chip">{{this}}</li>{{/each}}</ul>
+        </div>
+        {{/each}}
+      </div>
+    </div>
+
+    <div class="xp-block" data-reveal>
+      <h3 class="case-subtitle">{{t.experience.educationTitle}}</h3>
+      <dl class="spec-list">
+        {{#each t.experience.education}}<div class="spec-row"><dt>{{k}}</dt><dd>{{v}}</dd></div>
+        {{/each}}
+      </dl>
+    </div>
+
+    <div class="xp-block" data-reveal>
+      <h3 class="case-subtitle">{{t.experience.languagesTitle}}</h3>
+      <dl class="spec-list">
+        {{#each t.experience.languages}}<div class="spec-row"><dt>{{k}}</dt><dd>{{v}}</dd></div>
+        {{/each}}
+      </dl>
+    </div>
+  </div>
+</section>

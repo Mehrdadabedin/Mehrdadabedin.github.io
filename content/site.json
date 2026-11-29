@@ -37,8 +37,118 @@
     "phoneDisplay": "+34 699 66 81 02"
   },
   "links": {
-    "github": "https://github.com/Mehrdadabedin"
+    "github": "https://github.com/Mehrdadabedin",
+    "linkedin": "https://www.linkedin.com/in/mehrdad-abedin"
   },
+  "person": {
+    "locality": "Benalmádena",
+    "region": "Málaga",
+    "country": "ES",
+    "knowsLanguage": [
+      "en",
+      "da",
+      "fa",
+      "es"
+    ]
+  },
+  "experience": [
+    {
+      "id": "icmbot",
+      "org": "ICMBot",
+      "from": "2026",
+      "to": ""
+    },
+    {
+      "id": "concentrix",
+      "org": "Concentrix",
+      "from": "2023",
+      "to": "2026"
+    },
+    {
+      "id": "corriger",
+      "org": "Corriger ApS",
+      "from": "2019",
+      "to": "2023"
+    },
+    {
+      "id": "certiphize",
+      "org": "Certiphize Inc.",
+      "from": "2011",
+      "to": "2019"
+    },
+    {
+      "id": "capernow",
+      "org": "Capernow A/S",
+      "from": "2007",
+      "to": "2011"
+    }
+  ],
+  "toolbox": [
+    {
+      "group": "frontend",
+      "items": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Vue.js",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "group": "backend",
+      "items": [
+        "Python",
+        "FastAPI",
+        "Django",
+        "C#",
+        ".NET / ASP.NET MVC",
+        "PHP",
+        "Laravel"
+      ]
+    },
+    {
+      "group": "data",
+      "items": [
+        "PostgreSQL",
+        "SQL Server",
+        "MySQL",
+        "Power BI"
+      ]
+    },
+    {
+      "group": "microsoft",
+      "items": [
+        "Dynamics 365",
+        "Power Apps",
+        "Power Automate",
+        "Dataverse",
+        "Azure Functions",
+        "Logic Apps",
+        "Entra ID",
+        "Microsoft 365"
+      ]
+    },
+    {
+      "group": "ai",
+      "items": [
+        "Claude Code",
+        "MCP",
+        "WebMCP"
+      ]
+    },
+    {
+      "group": "delivery",
+      "items": [
+        "pytest",
+        "Vitest",
+        "Playwright",
+        "GitHub Actions",
+        "Docker",
+        "Capacitor (Android)"
+      ]
+    }
+  ],
   "capabilities": [
     "ai",
     "azure",
@@ -94,7 +204,8 @@
           "FastAPI",
           "Pydantic v2",
           "SQLAlchemy 2",
-          "Alembic"
+          "Alembic",
+          "WebSocket"
         ]
       },
       {
@@ -107,8 +218,10 @@
       {
         "group": "quality",
         "items": [
+          "pytest",
           "Vitest",
           "Playwright",
+          "GitHub Actions",
           "Capacitor"
         ]
       }

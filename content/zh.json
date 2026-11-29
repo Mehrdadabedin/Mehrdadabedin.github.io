@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Mehrdad Abedin — 解决方案架构师 · AI 与 Microsoft 技术",
-    "description": "解决方案架构师，在软件开发、IT 咨询和 Microsoft 技术领域拥有近 20 年经验，专注 AI、Azure、Power Platform、Dynamics 365 与全栈开发。",
+    "description": "解决方案架构师与全栈开发者，拥有 19 年经验：React、TypeScript、Python、C# / .NET、AI 智能体、Azure、Power Platform 与 Dynamics 365。常驻西班牙马拉加，可承接合同与项目合作。",
     "ogTitle": "Mehrdad Abedin — 解决方案架构师",
     "ogImageAlt": "Mehrdad Abedin。解决方案架构师：AI、Microsoft 技术与全栈开发。"
   },
@@ -19,6 +19,7 @@
     "newSite": "（外部网站）"
   },
   "nav": {
+    "experience": "经历",
     "capabilities": "能力",
     "work": "项目",
     "certificates": "认证",
@@ -33,29 +34,113 @@
       "全栈开发"
     ],
     "lead": "我将*复杂*的技术与业务难题，转化为*切实可行*、以使用者为本的解决方案。",
-    "intro": "近 20 年从业经验，涵盖软件开发、IT 咨询、Microsoft 技术与解决方案架构。",
+    "intro": "19 年企业软件经验，足迹遍及丹麦、加拿大和西班牙：C# 与 SQL Server 系统、Dynamics 365 架构，以及如今的 React、Python 和 AI 智能体。",
     "ctaPrimary": "一起聊聊",
     "ctaSecondary": "查看精选项目",
     "specTitle": "概览",
     "spec": [
       {
         "k": "经验",
-        "v": "近 20 年"
+        "v": "19 年 · 3 个国家"
       },
       {
-        "k": "角色",
-        "v": "解决方案架构"
+        "k": "可承接",
+        "v": "合同与项目合作"
       },
       {
-        "k": "生态",
-        "v": "Azure、Power Platform、Dynamics 365"
+        "k": "所在地",
+        "v": "西班牙马拉加 · 远程或现场"
       },
       {
-        "k": "成果",
-        "v": "从构想到可用的软件"
+        "k": "技术栈",
+        "v": "React、TypeScript、Python、C# / .NET、Azure、Dynamics 365"
       }
     ],
     "scroll": "向下滚动"
+  },
+  "experience": {
+    "title": "19 年，三个国家。",
+    "intro": "哥本哈根的收银系统，多伦多的客户项目，马拉加的 Microsoft 解决方案架构，以及如今已上线运行的自有产品。",
+    "present": "至今",
+    "items": {
+      "icmbot": {
+        "role": "创始人兼全栈开发者",
+        "place": "自有产品 · 西班牙马拉加",
+        "points": [
+          "独立设计、开发并运营一款已上线的全栈产品：React 与 TypeScript 前端，Python 与 FastAPI 后端，PostgreSQL 数据库，托管于欧盟，并提供 Android 应用。",
+          "质量优先：3,300 多项自动化测试，每次推送都运行持续集成，已审查并合并 350 多个拉取请求。",
+          "借助 Claude Code 进行 AI 辅助开发：由我确定需求与架构，审查每一处改动，并负责测试、部署和线上运行。"
+        ]
+      },
+      "concentrix": {
+        "role": "解决方案领域专家（商业应用）",
+        "place": "西班牙马拉加省贝纳尔马德纳",
+        "points": [
+          "为客户提供 Microsoft Dynamics 365 与 Power Platform 方面的咨询：功能、许可与解决方案架构。",
+          "主持需求调研研讨会，并用 Power Apps、Power Automate 和 Power BI 把业务需求转化为方案设计、演示和概念验证。",
+          "与 Azure 专家和客户团队协作，处理集成、身份（Entra ID）与平台架构。"
+        ]
+      },
+      "corriger": {
+        "role": "解决方案开发工程师",
+        "place": "丹麦瓦埃勒",
+        "points": [
+          "使用 Python 开发了一套收银（POS）系统和一套财务管理系统，服务于日常零售与财务工作。",
+          "部署 Microsoft 365 服务，并管理 Azure Active Directory 的账户、访问与权限。"
+        ]
+      },
+      "certiphize": {
+        "role": "IT 顾问、系统开发工程师与架构师",
+        "place": "加拿大多伦多",
+        "points": [
+          "在多个客户项目中担任系统开发工程师和系统架构师，以 Agile / Scrum 方式协作。",
+          "使用 C#、ASP.NET MVC 和 SQL Server 设计并开发前后端应用，并使用 PHP、Laravel、Django 和 Vue.js 构建 Web 应用。",
+          "把业务需求转化为应用架构、可维护的软件和技术文档。"
+        ]
+      },
+      "capernow": {
+        "role": "系统开发工程师",
+        "place": "丹麦哥本哈根",
+        "points": [
+          "使用 C#、ASP.NET、SQL Server、XML/XSL 和 JavaScript 开发并维护 ITMS 与电子收银（e-POS）系统。"
+        ]
+      }
+    },
+    "toolboxTitle": "技术工具",
+    "toolGroups": {
+      "frontend": "前端",
+      "backend": "后端",
+      "data": "数据",
+      "microsoft": "Microsoft 平台",
+      "ai": "AI 智能体与工具",
+      "delivery": "测试与交付"
+    },
+    "educationTitle": "教育",
+    "education": [
+      {
+        "k": "计算机科学",
+        "v": "丹麦哥本哈根 · 2005"
+      }
+    ],
+    "languagesTitle": "语言",
+    "languages": [
+      {
+        "k": "英语",
+        "v": "流利"
+      },
+      {
+        "k": "丹麦语",
+        "v": "流利"
+      },
+      {
+        "k": "波斯语",
+        "v": "母语"
+      },
+      {
+        "k": "西班牙语",
+        "v": "基础，持续提升"
+      }
+    ]
   },
   "capabilities": {
     "title": "能力目录。",
@@ -103,16 +188,16 @@
     "authority": "后端是唯一可信数据源：所有权威的牌局状态都由服务器掌控。",
     "facts": [
       {
-        "value": "9",
-        "label": "每桌玩家数"
+        "value": "3,300+",
+        "label": "自动化测试"
       },
       {
-        "value": "8",
-        "label": "AI 对手性格"
+        "value": "350+",
+        "label": "已合并的拉取请求"
       },
       {
-        "value": "3",
-        "label": "教练模式"
+        "value": "4",
+        "label": "种上线语言"
       }
     ],
     "highlightsTitle": "亮点",
@@ -122,24 +207,24 @@
         "body": "牌力评估器、下注规则，以及多人底池的边池计算，筹码严格守恒。"
       },
       {
-        "title": "锦标赛引擎",
-        "body": "盲注结构与计时器，与真实锦标赛一致。"
-      },
-      {
-        "title": "8 种 AI 性格",
-        "body": "对手风格各异，其范围取决于位置和筹码量。"
-      },
-      {
         "title": "ICM 数学",
         "body": "精确 ICM 权益、泡沫期压力、风险溢价、权益计算引擎（精确计算与蒙特卡洛模拟）、13×13 范围矩阵，以及推弃（push/fold）引擎。"
       },
       {
-        "title": "因材施教",
-        "body": "初级、中级、高级三种教练模式，另有测验模式为每一个决策打分。"
+        "title": "实时与多人",
+        "body": "牌桌状态通过 WebSocket 推送，支持邀请好友同桌，并设有行动计时。"
       },
       {
-        "title": "同样支持 Android",
-        "body": "同一款应用，通过 Capacitor 打包为 Android 版本。"
+        "title": "账户、隐私与安全",
+        "body": "Google 登录、数据导出与账户删除、欧盟托管、严格的安全响应头和访问频率限制。"
+      },
+      {
+        "title": "按产品标准测试",
+        "body": "3,300 多项单元、集成和端到端测试，每次推送都由 CI 运行。"
+      },
+      {
+        "title": "Web 与 Android，四种语言",
+        "body": "同一套代码同时支持 Web 和 Android 应用（Capacitor），提供英语、西班牙语、中文和波斯语。"
       }
     ],
     "stackTitle": "技术栈",
@@ -247,11 +332,35 @@
         "title": "从构想到软件",
         "body": "目标始终如一：做出真正能用、而且真正有人在用的软件。"
       }
+    ],
+    "waysTitle": "合作方式。",
+    "waysIntro": "面向需要资深支持、又不想经历漫长招聘流程的开发机构和产品团队。",
+    "ways": [
+      {
+        "title": "补充资深人力",
+        "body": "我在一个项目或几个迭代中加入您的团队，端到端交付功能：前端、API、数据库和测试。"
+      },
+      {
+        "title": "架构与技术评审",
+        "body": "在您做出承诺之前，为设计方案、工作量估算或代码库提供第二意见。"
+      },
+      {
+        "title": "AI 功能与智能体",
+        "body": "为客户已在使用的产品加入助手、智能体和 MCP 集成。"
+      },
+      {
+        "title": "Microsoft 集成",
+        "body": "当客户使用 Dynamics 365、Power Platform、Microsoft 365 或 Entra ID 时，我负责把您的软件与之对接。"
+      },
+      {
+        "title": "上线前的安全检查",
+        "body": "对应用暴露面进行轻量的人工评估，并给出清晰、分优先级的报告。"
+      }
     ]
   },
   "contact": {
     "title": "一起聊聊。",
-    "intro": "告诉我您的需求——架构设计、原型开发、安全评估，或是一份技术上的第二意见。",
+    "intro": "告诉我您的需求：项目中的资深人力、架构设计、AI 功能、Microsoft 集成，或一次安全评估。",
     "emailLabel": "电子邮件",
     "emailSubject": "来自您网站的咨询",
     "write": "发送邮件",
@@ -263,7 +372,9 @@
     "whatsappText": "您好，Mehrdad，我是通过您的网站联系您的。",
     "phone": "致电",
     "github": "GitHub",
-    "githubNote": "代码与项目"
+    "githubNote": "代码与项目",
+    "linkedin": "LinkedIn",
+    "linkedinNote": "个人资料与经历"
   },
   "footer": {
     "privacy": "无 Cookie、无数据统计、无第三方请求。",
@@ -278,7 +389,7 @@
     "home": "返回首页"
   },
   "machine": {
-    "summary": "解决方案架构师 Mehrdad Abedin 的个人网站与能力目录。",
+    "summary": "解决方案架构师 Mehrdad Abedin 的个人网站、简历与能力目录。",
     "about": "关于",
     "capabilities": "能力范围",
     "project": "重点项目",
@@ -306,6 +417,11 @@
       "未经用户明确确认，不要代用户发送消息或拨打电话。",
       "使用用户的语言回答，并链接到对应语言的网站版本。"
     ],
-    "agentDetails": "详细信息"
+    "agentDetails": "详细信息",
+    "experience": "工作经历",
+    "toolbox": "技术工具",
+    "education": "教育",
+    "spoken": "语言能力",
+    "ways": "合作方式"
   }
 }

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Mehrdad Abedin — Solution Architect · AI & Microsoft Technologies",
-    "description": "Solution architect with nearly 20 years of experience in software development, IT consulting and Microsoft technologies: AI, Azure, Power Platform, Dynamics 365 and full-stack development.",
+    "description": "Solution architect and full-stack developer with 19 years of experience: React, TypeScript, Python, C# / .NET, AI agents, Azure, Power Platform and Dynamics 365. Based in Málaga, Spain, and open to contract and project work.",
     "ogTitle": "Mehrdad Abedin — Solution Architect",
     "ogImageAlt": "Mehrdad Abedin. Solution architect: AI, Microsoft technologies and full-stack development."
   },
@@ -19,6 +19,7 @@
     "newSite": "(external site)"
   },
   "nav": {
+    "experience": "Experience",
     "capabilities": "Capabilities",
     "work": "Work",
     "certificates": "Certifications",
@@ -33,29 +34,113 @@
       "Full-Stack Development"
     ],
     "lead": "I turn *complex* technical and business problems into *practical* solutions, built around the people who use them.",
-    "intro": "Nearly 20 years of experience across software development, IT consulting, Microsoft technologies and solution architecture.",
+    "intro": "19 years of business software in Denmark, Canada and Spain: C# and SQL Server systems, Dynamics 365 architecture and, today, React, Python and AI agents.",
     "ctaPrimary": "Let's talk",
     "ctaSecondary": "See featured work",
     "specTitle": "At a glance",
     "spec": [
       {
         "k": "Experience",
-        "v": "Nearly 20 years"
+        "v": "19 years · 3 countries"
       },
       {
-        "k": "Role",
-        "v": "Solution architecture"
+        "k": "Available for",
+        "v": "Contract and project work"
       },
       {
-        "k": "Ecosystem",
-        "v": "Azure, Power Platform, Dynamics 365"
+        "k": "Based in",
+        "v": "Málaga, Spain · remote or on site"
       },
       {
-        "k": "Outcome",
-        "v": "From idea to working software"
+        "k": "Stack",
+        "v": "React, TypeScript, Python, C# / .NET, Azure, Dynamics 365"
       }
     ],
     "scroll": "Scroll"
+  },
+  "experience": {
+    "title": "19 years, three countries.",
+    "intro": "Point-of-sale systems in Copenhagen, client projects in Toronto, Microsoft solution architecture in Málaga and, today, my own product in production.",
+    "present": "Present",
+    "items": {
+      "icmbot": {
+        "role": "Founder and full-stack developer",
+        "place": "Own product · Málaga, Spain",
+        "points": [
+          "Designed, built and run a live full-stack product: React and TypeScript front end, Python and FastAPI back end, PostgreSQL, hosted in the EU, with an Android app.",
+          "Quality first: over 3,300 automated tests, continuous integration on every push and more than 350 reviewed pull requests.",
+          "AI-assisted delivery with Claude Code: I set the requirements and the architecture, review every change and own testing, deployment and production."
+        ]
+      },
+      "concentrix": {
+        "role": "Solution Area Specialist · BizApps",
+        "place": "Benalmádena, Málaga, Spain",
+        "points": [
+          "Advised customers on Microsoft Dynamics 365 and Power Platform: capabilities, licensing and solution architecture.",
+          "Led discovery workshops and turned business needs into solution designs, demos and proofs of concept in Power Apps, Power Automate and Power BI.",
+          "Worked with Azure specialists and account teams on integration, identity (Entra ID) and platform architecture."
+        ]
+      },
+      "corriger": {
+        "role": "Solution Developer",
+        "place": "Vejle, Denmark",
+        "points": [
+          "Built a Python point-of-sale system and an accounting management system for day-to-day retail and finance work.",
+          "Deployed Microsoft 365 services and managed Azure Active Directory accounts, access and permissions."
+        ]
+      },
+      "certiphize": {
+        "role": "IT Consultant, System Developer and Architect",
+        "place": "Toronto, Canada",
+        "points": [
+          "System developer and architect across multiple client projects, working in Agile / Scrum teams.",
+          "Designed and built front-end and back-end applications in C#, ASP.NET MVC and SQL Server, and web applications with PHP, Laravel, Django and Vue.js.",
+          "Turned business requirements into application architectures, maintainable software and technical documentation."
+        ]
+      },
+      "capernow": {
+        "role": "System Developer",
+        "place": "Copenhagen, Denmark",
+        "points": [
+          "Developed and maintained ITMS and electronic point-of-sale (e-POS) systems with C#, ASP.NET, SQL Server, XML/XSL and JavaScript."
+        ]
+      }
+    },
+    "toolboxTitle": "Toolbox",
+    "toolGroups": {
+      "frontend": "Front end",
+      "backend": "Back end",
+      "data": "Data",
+      "microsoft": "Microsoft platform",
+      "ai": "AI agents and tooling",
+      "delivery": "Testing and delivery"
+    },
+    "educationTitle": "Education",
+    "education": [
+      {
+        "k": "Computer Science",
+        "v": "Copenhagen, Denmark · 2005"
+      }
+    ],
+    "languagesTitle": "Languages",
+    "languages": [
+      {
+        "k": "English",
+        "v": "Fluent"
+      },
+      {
+        "k": "Danish",
+        "v": "Fluent"
+      },
+      {
+        "k": "Farsi",
+        "v": "Native"
+      },
+      {
+        "k": "Spanish",
+        "v": "Basic, improving"
+      }
+    ]
   },
   "capabilities": {
     "title": "A catalogue of what I do.",
@@ -103,16 +188,16 @@
     "authority": "The backend is the single source of truth: it owns all authoritative game state.",
     "facts": [
       {
-        "value": "9",
-        "label": "players per table"
+        "value": "3,300+",
+        "label": "automated tests"
       },
       {
-        "value": "8",
-        "label": "AI personalities"
+        "value": "350+",
+        "label": "pull requests merged"
       },
       {
-        "value": "3",
-        "label": "coach modes"
+        "value": "4",
+        "label": "languages live"
       }
     ],
     "highlightsTitle": "Highlights",
@@ -122,24 +207,24 @@
         "body": "Hand evaluator, betting rules and multiway side pots with exact chip conservation."
       },
       {
-        "title": "Tournament engine",
-        "body": "Blind structure and timer, just like a real tournament."
-      },
-      {
-        "title": "8 AI personalities",
-        "body": "Opponents with distinct styles and ranges that depend on position and stack size."
-      },
-      {
         "title": "ICM mathematics",
         "body": "Exact ICM equity, bubble pressure, risk premium, an equity engine (exact and Monte Carlo), a 13×13 range matrix and a push/fold engine."
       },
       {
-        "title": "Coaching at your level",
-        "body": "Beginner, Intermediate and Advanced coach modes, plus a test mode that grades every decision."
+        "title": "Real time and multiplayer",
+        "body": "The table is pushed over a WebSocket, with friends tables by invitation and a turn clock."
       },
       {
-        "title": "On Android too",
-        "body": "The same app, packaged for Android with Capacitor."
+        "title": "Accounts, privacy and security",
+        "body": "Google sign-in, data export and account deletion, EU hosting, strict security headers and rate limits."
+      },
+      {
+        "title": "Tested like a product",
+        "body": "Over 3,300 unit, integration and end-to-end tests, run by CI on every push."
+      },
+      {
+        "title": "Web and Android, four languages",
+        "body": "One codebase for the web and an Android app (Capacitor), in English, Spanish, Chinese and Persian."
       }
     ],
     "stackTitle": "Stack",
@@ -247,11 +332,35 @@
         "title": "From idea to software",
         "body": "The goal is always the same: software that works, and that people actually use."
       }
+    ],
+    "waysTitle": "Ways to work together.",
+    "waysIntro": "For agencies and product teams that need senior help without a long hiring process.",
+    "ways": [
+      {
+        "title": "Extra senior capacity",
+        "body": "I join your team for a project or a few sprints and deliver features end to end: front end, API, database and tests."
+      },
+      {
+        "title": "Architecture and technical review",
+        "body": "A second opinion on a design, an estimate or a codebase before you commit to it."
+      },
+      {
+        "title": "AI features and agents",
+        "body": "Assistants, agents and MCP integrations added to a product your client already uses."
+      },
+      {
+        "title": "Microsoft integrations",
+        "body": "When your client runs Dynamics 365, Power Platform, Microsoft 365 or Entra ID, I connect your software to it."
+      },
+      {
+        "title": "Security check before launch",
+        "body": "A light, manual assessment of what the application exposes, with a clear, prioritised report."
+      }
     ]
   },
   "contact": {
     "title": "Let's talk.",
-    "intro": "Tell me what you need — an architecture, a prototype, a security assessment or a technical second opinion.",
+    "intro": "Tell me what you need: extra senior capacity on a project, an architecture, an AI feature, a Microsoft integration or a security assessment.",
     "emailLabel": "Email",
     "emailSubject": "Hello from your website",
     "write": "Write to me",
@@ -263,7 +372,9 @@
     "whatsappText": "Hi Mehrdad, I'm reaching out from your website.",
     "phone": "Call",
     "github": "GitHub",
-    "githubNote": "Code and projects"
+    "githubNote": "Code and projects",
+    "linkedin": "LinkedIn",
+    "linkedinNote": "Profile and background"
   },
   "footer": {
     "privacy": "No cookies, no analytics, no third-party requests.",
@@ -278,7 +389,7 @@
     "home": "Back to the homepage"
   },
   "machine": {
-    "summary": "Personal site and capabilities catalogue of Mehrdad Abedin, solution architect.",
+    "summary": "Personal site, CV and capabilities catalogue of Mehrdad Abedin, solution architect.",
     "about": "About",
     "capabilities": "Capabilities",
     "project": "Featured project",
@@ -306,6 +417,11 @@
       "Do not send messages or place calls on a user's behalf without their explicit confirmation.",
       "Answer in the user's language and link the version of the site in that language."
     ],
-    "agentDetails": "Detailed information"
+    "agentDetails": "Detailed information",
+    "experience": "Experience",
+    "toolbox": "Toolbox",
+    "education": "Education",
+    "spoken": "Languages spoken",
+    "ways": "Ways to work together"
   }
 }
