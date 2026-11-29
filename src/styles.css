@@ -49,6 +49,7 @@
   --fs-2xl: clamp(2.2rem, 1.55rem + 3vw, 4.4rem);
   /* Sized by width and by height, so the proposition and CTAs stay above the fold. */
   --fs-hero: min(clamp(2.9rem, .8rem + 11.5vw, 10.5rem), 13vh + 1rem);
+  --fs-hero-cap: min(10.5rem, 20vh + 1rem);
 
   --gutter: max(clamp(1rem, 4.2vw, 3.5rem), env(safe-area-inset-left), env(safe-area-inset-right));
   --max: 90rem;
@@ -383,7 +384,21 @@ main:focus { outline: none; }
 .langs a:hover { color: var(--ink); background: var(--line); }
 /* Quiet active state: the name mark, not the language pill, leads the header. */
 .langs a[aria-current="page"] { background: var(--paper-2); color: var(--ink); font-weight: 600; box-shadow: inset 0 0 0 1px var(--line-2); }
-.lang-short { display: none; }
+/* Compact switch in the bar (ES / EN / 中文) at every width; the full native name stays the accessible name. */
+.langs ul { flex: none; }
+.langs .lang-long {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 29.99em) {
+  /* Phones: the switch needs the room, and the name is the first thing in the hero below. */
+  .brand-name { display: none; }
+  .langs a { min-width: 2.25rem; padding: 0 .45rem; }
+}
 
 .theme-toggle .i-sun { display: none; }
 :root[data-theme="dark"] .theme-toggle .i-sun { display: block; }
@@ -426,17 +441,6 @@ main:focus { outline: none; }
   .nav a { white-space: nowrap; }
   /* Numbers live in the full-screen menu; the bar stays compact. */
   .nav-num { display: none; }
-  /* Compact switch in the bar (ES / EN / 中文); the full native name stays the accessible name. */
-  .langs ul { flex: none; }
-  .langs .lang-short { display: inline; }
-  .langs .lang-long {
-    position: absolute;
-    width: 1px; height: 1px;
-    margin: -1px; padding: 0;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
   .menu-toggle { display: none !important; }
 }
 
@@ -482,12 +486,11 @@ main:focus { outline: none; }
   }
   .js .nav a::after { display: none; }
   .js .nav-num { font-size: .75rem; min-width: 1.75rem; }
-  .js .langs ul { align-self: flex-start; display: inline-flex; }
 
   /* Without JS: compact wrapped header (not sticky) */
   html:not(.js) .site-header { position: relative; }
   html:not(.js) .header-inner { flex-wrap: wrap; padding-block: .5rem; }
-  html:not(.js) .header-panel { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; }
+  html:not(.js) .header-panel { order: 1; width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; }
   html:not(.js) .nav ul { flex-wrap: wrap; column-gap: 1rem; }
 }
 
@@ -538,7 +541,7 @@ main:focus { outline: none; }
 }
 .js .hero { margin-top: calc(var(--header-h) * -1); padding-top: calc(var(--header-h) + clamp(1.5rem, 4vw, 3.5rem)); }
 @media (min-width: 64em) and (max-height: 50em) {
-  :root { --fs-hero: min(10.5rem, 12vh); }
+  :root { --fs-hero: min(10.5rem, 12vh); --fs-hero-cap: min(10.5rem, 18vh); }
 }
 .hero-bg {
   position: absolute;
@@ -635,8 +638,11 @@ main:focus { outline: none; }
 } }
 
 .hero-name {
+  /* One line. System fonts set the name 6.8em to 7.7em wide (Roboto to Noto Sans); a wider font wraps it to two lines. */
+  --name-space: 100cqi;
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
+  column-gap: .2em;
   margin-block: clamp(1rem, 2.5vw, 2rem) clamp(1.5rem, 3vw, 2.75rem);
   font-size: var(--fs-hero);
   font-weight: 600;
@@ -653,8 +659,12 @@ main:focus { outline: none; }
   margin-left: .05em;
   background: var(--accent);
 }
-@media (min-width: 48em) {
-  .hero-line-2 { padding-left: calc((100% + var(--gap)) / 12 * 2); }
+@media (min-width: 48em) { .hero-name { --name-space: calc(100cqi - 12rem - var(--gap)); } }
+@media (min-width: 80em) { .hero-name { --name-space: calc(100cqi - 16rem - var(--gap)); } }
+/* Sized from the room beside the photo, so the name fills one line at any width. Without container units the older size above stays and the name wraps. */
+@supports (width: 1cqi) {
+  .hero-top { container-type: inline-size; }
+  .hero-name { font-size: min(var(--name-space) / 7.7, var(--fs-hero-cap)); }
 }
 
 .hero-grid { display: grid; gap: clamp(2.5rem, 6vw, 4rem) var(--gap); }
