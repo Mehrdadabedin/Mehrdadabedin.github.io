@@ -583,16 +583,16 @@ main:focus { outline: none; }
 }
 .hero-top .hero-roles { grid-area: roles; }
 .hero-top .hero-name { grid-area: name; }
-/* A 64 px pixel portrait, scaled up without smoothing. Its background is transparent: the tile colour comes from the theme. */
 .hero-photo {
   grid-area: photo;
-  width: 6rem;
+  width: 6.5rem;
   aspect-ratio: 1;
   overflow: hidden;
+  border: 1px solid var(--line-2);
   border-radius: var(--radius);
-  background: var(--accent);
+  background: var(--paper-2);
 }
-.hero-photo img { display: block; width: 100%; height: 100%; image-rendering: pixelated; }
+.hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
 @media (min-width: 48em) {
   .hero-top { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "roles photo" "name photo"; align-items: end; column-gap: var(--gap); }
   .hero-photo { width: 12rem; margin-bottom: clamp(1.5rem, 3vw, 2.75rem); border-radius: var(--radius-lg); }

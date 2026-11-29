@@ -113,7 +113,8 @@ The "Ways to work together" list is `approach.ways` in each language file.
 
 ### Portrait, tool logos and the MA logo
 
-- **Portrait:** `src/static/portrait.png` is a 64 × 64 pixel-art image with a transparent background. CSS scales it up without smoothing (`image-rendering: pixelated`) and gives the tile its colour (`--accent`), so it follows the light and dark themes. Its alt text is `hero.photoAlt` in each language file.
+
+- **Portrait:** `src/static/portrait.jpg` is the owner's photo, 472 × 472, saved without metadata. To change it, replace the file with another square JPEG of the same name. Its alt text is `hero.photoAlt` in each language file.
 - **Tool logos:** the row under the hero comes from `tech` in `content/site.json` (`id` and `name`). Each `id` needs a `<symbol id="l-<id>">` in `src/partials/sprite.html`; the build fails on a missing one. The 11 symbols are path data from [Simple Icons](https://simpleicons.org/) 16.39.0 (CC0), drawn in one colour. The logos are trademarks of their owners and are used only to name the tools.
 - **Logo:** the MA monogram (an M that shares its right stem with the A, plus the vermilion dot) lives in four places that must stay in step: `src/partials/mark.html` (header, footer, 404), `src/static/favicon.svg`, the `icon()` template in `tools/render-images.mjs` (app icons) and `src/og.svg` (social cards). After changing it, re-render the PNGs as described below.
 
