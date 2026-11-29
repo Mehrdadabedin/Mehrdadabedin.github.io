@@ -1,6 +1,6 @@
 # mehrdadabedin.github.io
 
-Personal portfolio and capabilities catalogue of **Mehrdad Abedin** — Solution Architect · AI & Microsoft Technologies · Full-Stack Development.
+Personal portfolio and capabilities catalogue of **Mehrdad Abedin** — Solution Architect · AI & Microsoft Technologies · AI Orchestration Development.
 
 Live at <https://mehrdadabedin.github.io/> in three languages:
 

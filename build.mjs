@@ -597,10 +597,14 @@ async function build() {
   const ogWarnings = [];
   for (const l of langs) {
     const t = dicts[l.code];
+    const ogRoles = t.hero.roles.join('  ·  ').toUpperCase();
+    // The role line has to end at the rule above it (1056 px, 1% kept spare). A mono glyph is .6em wide, a CJK one 1em, each plus .12em tracking.
+    const ogRolesEm = [...ogRoles].reduce((w, ch) => w + (ch.codePointAt(0) > 0x2E7F ? 1.12 : 0.72), 0);
     const og = {
       host: new URL(base).host.toUpperCase(),
       first: nameParts.first, last: nameParts.last,
-      roles: t.hero.roles.join('  ·  ').toUpperCase(),
+      roles: ogRoles,
+      rolesSize: Math.min(19, Math.floor(10450 / ogRolesEm) / 10),
       guides,
     };
     const svg = render(ogTpl, { og }, 'og.svg');

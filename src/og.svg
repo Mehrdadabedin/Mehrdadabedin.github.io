@@ -25,5 +25,5 @@
   <text class="sans" x="68" y="300" font-size="146" font-weight="600" letter-spacing="-7" fill="#F4F2ED">{{og.first}}</text>
   <text class="sans" x="68" y="436" font-size="146" font-weight="600" letter-spacing="-7" fill="#F4F2ED">{{og.last}}<tspan fill="#FF6B45">.</tspan></text>
   <line x1="72" y1="506" x2="1128" y2="506" stroke="#F4F2ED" stroke-opacity=".16"/>
-  <text class="mono" x="72" y="554" font-size="19" fill="#ECE9E2">{{og.roles}}</text>
+  <text class="mono" x="72" y="554" font-size="{{og.rolesSize}}" fill="#ECE9E2">{{og.roles}}</text>
 </svg>
