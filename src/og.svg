@@ -18,8 +18,8 @@
   <g stroke="url(#fade)" stroke-width="1">{{{og.guides}}}</g>
   <g transform="translate(72 64)">
     <rect width="40" height="40" rx="9" fill="#ECE9E2"/>
-    <path d="M10 28.1V11.9l6.9 9.4 6.9-9.4v16.2" fill="none" stroke="#121211" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="27.2" y="24.7" width="3.4" height="3.4" fill="#FF6B45"/>
+    <g transform="scale(1.25)"><path d="M5.6 22.5V9.5l4.75 7 4.75-7v13M15.1 9.5l8 13M15.1 17.75h4.9" fill="none" stroke="#121211" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24.85" y="19.75" width="2.75" height="2.75" fill="#FF6B45"/></g>
   </g>
   <text class="mono" x="128" y="91" font-size="15" fill="#A9A59C">{{og.host}}</text>
   <text class="sans" x="68" y="300" font-size="146" font-weight="600" letter-spacing="-7" fill="#F4F2ED">{{og.first}}</text>

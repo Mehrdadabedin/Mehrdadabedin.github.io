@@ -65,7 +65,7 @@ for (const f of (await readdir(path.join(DIST, 'og'))).filter((f) => f.endsWith(
 await writeFile(path.join(ROOT, 'src', 'og-rendered.json'), `${JSON.stringify(record, null, 2)}\n`);
 
 // App icons: the mark on a padded tile (light palette; no media queries in raster icons).
-const icon = (size, radius) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="${size}" height="${size}"><rect width="32" height="32" rx="${radius}" fill="#131312"/><g transform="translate(4 4) scale(.75)"><path d="M8 22.5V9.5l5.5 7.5L19 9.5v13" fill="none" stroke="#F4F2ED" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="21.75" y="19.75" width="2.75" height="2.75" fill="#FF6B45"/></g></svg>`;
+const icon = (size, radius) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="${size}" height="${size}"><rect width="32" height="32" rx="${radius}" fill="#131312"/><g transform="translate(4 4) scale(.75)"><path d="M5.6 22.5V9.5l4.75 7 4.75-7v13M15.1 9.5l8 13M15.1 17.75h4.9" fill="none" stroke="#F4F2ED" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="24.85" y="19.75" width="2.75" height="2.75" fill="#FF6B45"/></g></svg>`;
 await shot(icon(180, 0), 180, 180, path.join(OUT, 'apple-touch-icon.png'));
 await shot(icon(192, 7), 192, 192, path.join(OUT, 'icon-192.png'));
 await shot(icon(512, 7), 512, 512, path.join(OUT, 'icon-512.png'));
