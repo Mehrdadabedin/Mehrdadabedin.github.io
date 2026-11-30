@@ -311,36 +311,24 @@
     "quote": "Convertir ideas en software que funciona.",
     "items": [
       {
-        "title": "Resolver lo difícil",
-        "body": "Me atraen los problemas técnicos complicados. Los desmonto hasta entenderlos y busco la solución más sencilla que funcione."
+        "title": "Primero, lo difícil",
+        "body": "Desmontar el problema hasta entenderlo. Después, construir la solución más sencilla que funcione."
       },
       {
-        "title": "Aprender y aplicar",
-        "body": "Aprendo tecnologías nuevas y las aplico cuando aportan algo concreto, no por moda."
+        "title": "Hecho para el uso real",
+        "body": "Comprensible, mantenible y ligado al negocio. Decidido con el cliente y el equipo, no desde lejos."
       },
       {
-        "title": "Diseño práctico",
-        "body": "Soluciones pensadas para el uso real: comprensibles, mantenibles y alineadas con el negocio."
-      },
-      {
-        "title": "Cerca de las personas",
-        "body": "Trabajo codo con codo con clientes y equipos. Las buenas decisiones salen de entender bien el contexto."
-      },
-      {
-        "title": "Prototipos y pruebas de concepto",
-        "body": "Un prototipo temprano responde preguntas que ninguna presentación puede responder."
-      },
-      {
-        "title": "De la idea al software",
-        "body": "El objetivo es siempre el mismo: software que funciona y que la gente usa."
+        "title": "Prototipo temprano",
+        "body": "Un prototipo temprano responde preguntas que ninguna presentación responde."
       }
     ],
     "waysTitle": "Formas de trabajar juntos.",
-    "waysIntro": "Para agencias y equipos de producto que necesitan apoyo sénior sin un proceso de contratación largo.",
+    "waysIntro": "Apoyo sénior para agencias y equipos de producto, sin un proceso de contratación largo.",
     "ways": [
       {
         "title": "Capacidad sénior adicional",
-        "body": "Me sumo a tu equipo durante un proyecto o unos sprints y entrego funcionalidades completas: frontend, API, base de datos y pruebas."
+        "body": "Un proyecto o unos sprints dentro de tu equipo. Funcionalidades entregadas de principio a fin: frontend, API, base de datos y pruebas."
       },
       {
         "title": "Arquitectura y revisión técnica",
@@ -348,15 +336,15 @@
       },
       {
         "title": "Funciones de IA y agentes",
-        "body": "Asistentes, agentes e integraciones MCP añadidos a un producto que tu cliente ya usa."
+        "body": "Asistentes, agentes e integraciones MCP para un producto que tu cliente ya usa."
       },
       {
         "title": "Integraciones con Microsoft",
-        "body": "Cuando tu cliente trabaja con Dynamics 365, Power Platform, Microsoft 365 o Entra ID, conecto tu software con ello."
+        "body": "Tu software conectado con Dynamics 365, Power Platform, Microsoft 365 o Entra ID."
       },
       {
         "title": "Revisión de seguridad antes del lanzamiento",
-        "body": "Una evaluación ligera y manual de lo que expone la aplicación, con un informe claro y priorizado."
+        "body": "Una evaluación manual de lo que expone la aplicación, con un informe priorizado."
       }
     ]
   },

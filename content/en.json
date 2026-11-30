@@ -311,52 +311,40 @@
     "quote": "Turning ideas into working software.",
     "items": [
       {
-        "title": "Solving the hard part",
-        "body": "I'm drawn to difficult technical problems. I take them apart until they make sense, then look for the simplest solution that works."
+        "title": "The hard part first",
+        "body": "Take the problem apart until it makes sense. Then build the simplest solution that works."
       },
       {
-        "title": "Learning, then applying",
-        "body": "I pick up new technologies and use them when they bring something concrete — not because they're fashionable."
+        "title": "Built for real use",
+        "body": "Understandable, maintainable and tied to the business. Decided with the customer and the team, not from a distance."
       },
       {
-        "title": "Practical design",
-        "body": "Solutions built for real use: understandable, maintainable and aligned with the business."
-      },
-      {
-        "title": "Close to people",
-        "body": "I work side by side with customers and teams. Good decisions come from understanding the context well."
-      },
-      {
-        "title": "Prototypes & proofs of concept",
-        "body": "An early prototype answers questions that no slide deck ever can."
-      },
-      {
-        "title": "From idea to software",
-        "body": "The goal is always the same: software that works, and that people actually use."
+        "title": "Prototype early",
+        "body": "An early prototype answers questions no slide deck can."
       }
     ],
     "waysTitle": "Ways to work together.",
-    "waysIntro": "For agencies and product teams that need senior help without a long hiring process.",
+    "waysIntro": "Senior help for agencies and product teams, without a long hiring process.",
     "ways": [
       {
         "title": "Extra senior capacity",
-        "body": "I join your team for a project or a few sprints and deliver features end to end: front end, API, database and tests."
+        "body": "A project or a few sprints inside your team. Features delivered end to end: front end, API, database and tests."
       },
       {
         "title": "Architecture and technical review",
-        "body": "A second opinion on a design, an estimate or a codebase before you commit to it."
+        "body": "A second opinion on a design, an estimate or a codebase before you commit."
       },
       {
         "title": "AI features and agents",
-        "body": "Assistants, agents and MCP integrations added to a product your client already uses."
+        "body": "Assistants, agents and MCP integrations for a product your client already uses."
       },
       {
         "title": "Microsoft integrations",
-        "body": "When your client runs Dynamics 365, Power Platform, Microsoft 365 or Entra ID, I connect your software to it."
+        "body": "Your software connected to Dynamics 365, Power Platform, Microsoft 365 or Entra ID."
       },
       {
         "title": "Security check before launch",
-        "body": "A light, manual assessment of what the application exposes, with a clear, prioritised report."
+        "body": "A manual assessment of what the application exposes, with a prioritised report."
       }
     ]
   },
